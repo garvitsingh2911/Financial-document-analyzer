@@ -1,0 +1,29 @@
+# Core framework
+crewai==0.130.0
+crewai-tools==0.47.1
+
+# Web framework
+fastapi==0.110.3
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# LLM and AI
+litellm>=1.30.0
+langchain-google-genai>=1.0.0
+langchain-community>=0.0.38
+langchain-core>=0.1.52
+google-generativeai>=0.5.4
+
+# PDF processing
+pypdf>=4.0.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Observability (optional, for production)
+opentelemetry-api>=1.25.0
+opentelemetry-sdk>=1.25.0
+opentelemetry-instrumentation-fastapi>=0.46b0
